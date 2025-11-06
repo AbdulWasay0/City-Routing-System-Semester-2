@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SFML Routing System", "SFML Routing System.vcxproj", "{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Debug|x64.ActiveCfg = Debug|x64
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Debug|x64.Build.0 = Debug|x64
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Debug|x86.ActiveCfg = Debug|Win32
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Debug|x86.Build.0 = Debug|Win32
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Release|x64.ActiveCfg = Release|x64
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Release|x64.Build.0 = Release|x64
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Release|x86.ActiveCfg = Release|Win32
+		{FACECD4E-DD2A-44CE-BC16-196EB46D3C57}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2500BC9B-0713-4266-BB44-5252ED4234E3}
+	EndGlobalSection
+EndGlobal
